@@ -270,7 +270,39 @@ Key Responsibilities:
 
 ---
 
+# AI-Created Splunk Log Aggregator
 
+I am working on an **AI-powered Splunk log aggregation solution** that reduces repetitive and noisy log data during incident investigation and provides a clear, chronological workflow for each investigation session.
+
+The tool is designed to collect log events from Splunk searches, normalize the returned data, identify and remove duplicate entries, group related events, and present the resulting information in a concise session-based view.
+
+### Key Capabilities
+
+- Removes duplicate log records caused by overlapping searches, repeated alerts, or recurring system events.
+- Aggregates related logs by session, service, correlation ID, transaction ID, or other relevant identifiers.
+- Presents log activity as a chronological session workflow for faster root-cause analysis.
+- Highlights the sequence of actions and exceptions across applications and backend systems.
+- Supports filtering and grouping of logs for clearer incident and production-support analysis.
+- Produces concise summaries to help engineers understand the issue without reviewing every raw log entry.
+
+### AI-Assisted Development
+
+The solution is being created with AI assistance across requirement clarification, search-query design, data-normalization logic, duplicate-detection rules, workflow generation, documentation, and troubleshooting.
+
+AI is used to accelerate development, but generated output is reviewed and validated by the developer before use. The implementation also follows responsible handling practices for production logs, including access control, secure configuration, data minimization, and protection of sensitive information.
+
+### Session Workflow
+
+1. **Start a session** — A unique investigation session is created for a specific incident or issue.
+2. **Submit Splunk data** — Search results or log events are collected using configured Splunk queries.
+3. **Normalize events** — Fields, timestamps, severity levels, and identifiers are standardized into a consistent format.
+4. **Detect duplicates** — Repeated events are identified using configurable fields such as timestamp, source, host, message, correlation ID, or transaction ID.
+5. **Aggregate records** — Unique or related events are grouped into services, sessions, transactions, or incidents.
+6. **Build the timeline** — Events are ordered chronologically to show the complete execution and failure workflow.
+7. **Generate summary** — The system presents key activities, recurring errors, affected components, and possible root-cause indicators.
+8. **Review and act** — Engineers validate the AI-assisted findings and use the summarized evidence for incident resolution or further investigation.
+
+---
 
 # 🧠 Frontend Engineering Knowledge
 
