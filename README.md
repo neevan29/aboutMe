@@ -148,41 +148,43 @@ Understanding application state is critical when developing large-scale frontend
 
 ---
 
-# 🏗️ Technical Leadership & Engineering Responsibilities
+## TECHNICAL LEADERSHIP & FRONTEND ENGINEERING
 
-My responsibilities extend beyond frontend development into technical coordination, engineering quality, and delivery support.
+**Frontend Technical Leadership**
+- Lead and coordinate frontend development activities, contribute to technical design discussions, guide component implementation, and support teams in delivering scalable enterprise UI solutions.
+- Participate in technical reviews, requirement analysis, effort estimation, code reviews, and delivery coordination.
+- Collaborate with architecture, business, design, backend, QA, and delivery teams to translate business requirements into effective technical solutions.
 
-### Frontend Technical Leadership
-- Coordinate frontend development activities.
-- Participate in UI technical design discussions.
-- Guide reusable component implementation.
-- Support developers in resolving complex UI issues.
-- Review code and encourage maintainable implementation.
-- Coordinate with business and client-facing teams.
+**Scalable Micro-Frontend Architecture**
+- Design and develop scalable micro-frontend application approaches by decomposing large frontend applications into independent, modular, and reusable feature-based modules.
+- Establish modular frontend development practices to support independent development, maintenance, testing, and deployment of application modules.
+- Define reusable component strategies, shared UI functionality, and integration approaches to maintain consistency across frontend modules.
+- Promote loosely coupled architecture principles to improve scalability, maintainability, flexibility, and team autonomy.
+- Collaborate with technical architects and cross-functional teams to evaluate frontend integration strategies and address architectural challenges.
 
-### UI Architecture & Design
-- Identify opportunities for component reuse.
-- Define consistent component implementation approaches.
-- Improve existing UI functionality.
-- Support reactive form implementation.
-- Encourage separation of UI and business logic.
-- Promote maintainable application structures.
+**Frontend Architecture & Reusable UI Engineering**
+- Develop reusable Angular and AngularJS components, reactive forms, and shared UI functionality to improve consistency, maintainability, and code reusability.
+- Apply component-based development principles and separation of concerns to build structured and maintainable frontend applications.
+- Enhance existing components and establish consistent frontend development practices.
 
-### Engineering Quality
-- Conduct peer code reviews.
-- Analyse and resolve application defects.
-- Support production issue investigation.
-- Maintain Git branching and merging practices.
-- Prepare test-case documentation.
-- Work with QA teams to support application quality.
+**Modern Frontend Development & State Management**
+- Hands-on experience with Angular, AngularJS, Vue 3, JavaScript (ES6+), HTML5, CSS3, jQuery, and Bootstrap.
+- Experience with Vuex and Redux for centralized state management and shared application data handling.
+- Working knowledge of Node.js, NPM, Webpack, and Gulp-based frontend build workflows.
 
-### Delivery & Stakeholder Collaboration
-- Understand and analyse business requirements.
-- Clarify functional requirements.
-- Participate in effort estimation.
-- Coordinate with onsite teams.
-- Support release activities and application enhancements.
-- Collaborate with backend, QA, and business teams.
+**Enterprise Application Engineering**
+- Develop and enhance complex enterprise functionality, including corporate-account consolidation, business login, user administration, user profiles, transaction management, and multilingual content workflows.
+- Focus on maintainable implementations, reliable application behavior, and consistent user experiences.
+
+**Quality Engineering & Application Support**
+- Conduct peer code reviews, support test-case documentation, perform defect analysis, and resolve production issues.
+- Follow Git branching and merging practices and support application maintenance and continuous enhancements.
+
+**AI-Powered Digital Transformation & Intelligent Automation**
+- Identify repetitive engineering and delivery activities that can be optimized through AI-assisted workflows and intelligent automation.
+- Leverage task-specific custom AI agents to assist with requirement analysis, technical documentation, code explanation, code-review preparation, test-case drafting, and troubleshooting knowledge retrieval.
+- Apply AI-assisted engineering practices to reduce manual effort, accelerate routine development activities, and improve team productivity.
+- Promote responsible AI adoption through developer validation and adherence to organizational security, privacy, and governance standards.
 
 ---
 
@@ -268,75 +270,7 @@ Key Responsibilities:
 
 ---
 
-# 🏦 Selected Enterprise Projects
 
-## 1. Infinity Retail Banking / YONO Business
-
-**Organization:** Temenos  
-**Role:** Team Lead  
-**Technology:** Angular 7, JavaScript, HTML5, CSS3, Node.js, Webpack.
-
-Project Contributions:
-- Reusable Angular components.
-- Reactive form development.
-- Corporate-account consolidation.
-- Business login workflows.
-- User administration.
-- Code reviews and application maintenance.
-
-## 2. SBI YONO Business
-
-**Organization:** Tech Mahindra  
-**Role:** UI Lead  
-**Technology:** Angular 7, JavaScript, HTML5, CSS3.
-
-Project Contributions:
-- User-profile management.
-- Corporate-account linking.
-- User-management functionality.
-- Transaction workflows based on user types.
-- Reusable component development.
-- Production support.
-
-## 3. SBI Internet Banking
-
-**Organization:** Tech Mahindra  
-**Role:** UI Lead  
-**Technology:** Angular 7, AngularJS, JavaScript, HTML5, CSS3.
-
-Project Contributions:
-- Manage-transaction functionality.
-- Corporate-user workflows.
-- User-profile features.
-- Existing component enhancements.
-- Production issue resolution.
-
-## 4. VEMT Cisco
-
-**Organization:** Tech Mahindra  
-**Role:** UI Lead  
-**Technology:** HTML5, AngularJS, JavaScript, jQuery, CSS, Bootstrap.
-
-Project Contributions:
-- Value-engineering management functionality.
-- Product listing.
-- Product grouping.
-- Estimated-pricing display.
-
-## 5. Online Bulk Booking
-
-**Organization:** Hurix Systems  
-**Client:** Tata McGraw Hill Books  
-**Role:** Software Developer / UI Developer  
-**Technology:** AngularJS, HTML5, JavaScript, CSS, Bootstrap.
-
-Project Contributions:
-- Online bulk-booking functionality.
-- Product-listing implementation.
-- Reusable UI components.
-- Application enhancements and maintenance.
-
----
 
 # 🧠 Frontend Engineering Knowledge
 
