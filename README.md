@@ -355,6 +355,9 @@ I am interested in connecting with frontend engineers, software architects, UI d
 
 I enjoy discussing frontend architecture, enterprise UI engineering, JavaScript frameworks, state management, and software engineering practices.
 
+- **LinkedIn:** https://www.linkedin.com/in/neevan029
+- **Email:** naveenrahul29@gmail.com
+
 **Naveenkumar V**  
 Technical UI Lead | Senior Frontend Engineer
 
